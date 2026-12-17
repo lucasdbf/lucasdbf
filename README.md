@@ -7,9 +7,9 @@
 ---
 
 ### Sobre mim
--  Estudante do Ensino Médio (2° Ano)
--  Cursando Desenvolvimento de Sistemas no SENAI (2° Semestre)
--  Estudando **Engenharia de Inteligência Artificial** (Curso por *Amit Shekhar*)
+-  Estudante do Ensino Médio (3° Ano)
+-  Cursando Desenvolvimento de Sistemas no SENAI (3° Semestre)
+-  Estudando **Engenharia de Inteligência Artificial**
 -  Foco e entusiasmo por **Automações**, **Inteligência Artificial** e **Desenvolvimento Backend**
 -  Atualmente aprofundando meus conhecimentos em **Java**, **PostgreSQL** e iniciando a jornada em **Python**
 
