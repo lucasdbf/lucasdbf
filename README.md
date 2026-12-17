@@ -1,7 +1,7 @@
-<h1 align="center"> Olá, eu sou o Lucas Fernandes 💻 </h1>
+<h1 align="center"> Olá, eu sou o Lucas Fernandes  </h1>
 
 <p align="center">
-  <em>Estudante de Desenvolvimento de Sistemas | Apaixonado por Automação e IA 🚀</em>
+  <em>Estudante de Desenvolvimento de Sistemas | Apaixonado por Automação e IA </em>
 </p>
 
 ---
